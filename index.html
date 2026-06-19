@@ -1,0 +1,65 @@
+<DOCTYPE html!>
+    <html lang="en">
+    <head> 
+        <meta charset="UTF-8">
+        <title>my first page</title>
+        <style>
+            body {
+                background-color: rgb(232, 212, 186);
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                text-align: center;
+            
+            }
+        h1 {
+            color: black;
+        }
+        
+           
+            img {
+                cursor: pointer;
+            }
+            .menue-link {
+                padding: 10px  20px;
+                font-size: xx-large;
+                color: rgb(63, 22, 107);
+                border: none;
+            
+            }
+            .time {
+                font-size: x-large;
+                color: blue;
+            }
+        
+        </style>
+        </head>
+        <body>
+            <h1> welcome to our website</h1>
+            
+            <img id="myimages" src ="waffles.jpg" width="300">
+            
+            <br><br><br><br><br><br>
+            <a class="menue-link" href="about.html">go to menue</a>
+            <br><br><br><br><br><br>
+            <div class= "time" id="clock">00:00:00</div>
+            <script>
+               
+                const theimage = document.getElementById('myimages');
+                theimage.addEventListener('click', function(){
+                    theimage.src = 'waffle2.jpg';
+                }
+            );
+            function updateClock() {
+    
+            const now = new Date();
+            
+            const timeString = now.toLocaleTimeString();
+            
+            document.getElementById('clock').textContent = timeString;
+        }
+        setInterval(updateClock, 1000);
+    
+        updateClock();
+        </script>
+        </body>
+
+    </html>
